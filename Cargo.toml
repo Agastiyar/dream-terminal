@@ -1,0 +1,25 @@
+[package]
+name = "dream-terminal"
+version = "1.0.0"
+edition = "2021"
+description = "Modern Windows Console with transparency, fullscreen and UTF-8 support"
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+repository = "https://github.com/Agastiyar/dream-terminal"
+readme = "README.md"
+keywords = ["windows", "console", "terminal", "cmd", "cli"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+windows = { version = "0.58", features = [
+    "Win32_System_Console", 
+    "Win32_Foundation", 
+    "Win32_UI_Input_KeyboardAndMouse"
+] }
+chrono = "0.4"
+
+[profile.release]
+opt-level = 2
+strip = true
+lto = true
+codegen-units = 1

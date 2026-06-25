@@ -1,0 +1,17 @@
+# Rust
+/target/
+/src0/
+/src2/
+**/*.rs.bk
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+*.exe
+*.dll
+
+# Cargo
+Cargo.lock
